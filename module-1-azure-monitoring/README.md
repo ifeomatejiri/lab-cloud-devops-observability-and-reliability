@@ -45,18 +45,39 @@ More than one service may be useful during a real incident. These are the best s
 
 1. Sign in to the Azure portal.
 2. Open Azure Monitor and review the available monitoring areas.
+Azure Monitor Overview: Review main menu(Overview,Activity log, Alert, Metrics, Logs, Service health, Workbook, etc) and Insight cards (App, Container, VM, Network Insight) Screenshot 01-Azure-Monitor-Overview.png
 3. Open Service Health and review the service issues and health advisories visible for your subscription.
+Service Health: Opened Service Issues "No active service issues". Screenshot: 04-Service-Health.png
 4. Open Resource Health for a resource you are authorised to inspect.
+Resource Health: Inspected and saved screenshot: 05-Resource-Health.png
 5. Open Azure Advisor and review its recommendation categories.
+Azure Advisor Overview showed 100% Cost score (1 recommendation), 85% Reliability score (4 recommendations on 3 resources). Security & Operation excellence also reviewed. Screenshot: 06-Azure-Advisor.png
 6. Record which services you inspected and what you observed. Do not claim a service was healthy unless you checked it.
 
 ## Completion checklist
 
-- [ ] I can explain the purpose of all six tools.
-- [ ] I can distinguish Service Health from Resource Health.
-- [ ] I can explain how Azure Monitor and Log Analytics work together.
-- [ ] I recorded observations from my own Azure environment.
+- [x] I can explain the purpose of all six tools.
+- [x] I can distinguish Service Health from Resource Health.
+- [x] I can explain how Azure Monitor and Log Analytics work together.
+- [x] I recorded observations from my own Azure environment.
+### Azure Monitor Overview
+![Azure Monitor Overview](01-Azure-Monitor-Overview.png)
 
+### Log Analytics
+![Log Analytics](02-Log-Analytics.png)
+
+### Application Insights
+![Application Insights](03-Application-Insights.png)
+
+### Service Health
+![Service Health](04-Service-Health.png)
+
+### Resource Health
+![Resource Health](05-Resource-Health.png)
+
+### Azure Advisor
+![Azure Advisor Overview](06-Azure-Advisor.png)
+![Azure Advisor Recommendations](06-Azure-Advisor-pat1.png)
 ## Evidence to add
 
 Add screenshots only after completing the exercise. Hide subscription IDs, tenant IDs, email addresses, resource identifiers, and other details you do not want public.
