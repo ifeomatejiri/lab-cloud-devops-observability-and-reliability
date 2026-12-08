@@ -46,11 +46,17 @@ The exact threshold and duration must be chosen using the application's baseline
 Before creating a rule, answer:
 
 1. What user journey or service matters?
+Blob storage read/write availability for `stobservabilityifeoma26` in `rg-observability-lab`.
 2. What telemetry measures its success or failure?
+Azure storage platform metric `Availability` (%).
 3. What level of impact requires action?
+average availability dropping below `99.5% (Sev 2 - warning), indicating degraded storage reachability before a total outage.
 4. How long should the condition persist before notifying someone?
+Evaluated every `5 minutes`over a `15-minutes` aggregation window to filter out brief transient blips. 
 5. Who should receive the notification?
+`None` configured for this lab environment(in production,this cloud operations on-call action group). 
 6. How will the alert be tested safely?
+Verified rule evaluation logic and portal configuration (`alert-storage-availability-low-ifeoma`) without injecting disruptive load, then disabled the rule after capturing verification evidence.
 
 ## Azure portal workflow
 
