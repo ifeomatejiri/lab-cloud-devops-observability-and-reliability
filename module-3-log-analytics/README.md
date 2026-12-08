@@ -202,24 +202,28 @@ These examples use the `AzureActivity` table. It contains Azure subscription act
 
 ## Practical results to record
 
-- Subscription context: `<record a safe description; do not publish IDs>`
-- Resource group: `<name>`
-- Workspace name: `<name>`
-- Workspace region: `<region>`
-- Resource monitored: `<resource type and safe name>`
-- Diagnostic categories enabled: `<categories>`
-- Destination table: `<table name>`
-- Query executed: `<paste query>`
-- Result: `<describe the actual result>`
+- Subscription context: `Lab subscription ID omitted or security`
+- Resource group: `rg-observability-lab`
+- Workspace name: `law-observability-ifeoma-lab`
+- Workspace region: `southafricanorth`
+- Resource monitored: `Storage account blob service(stobservabilityifeoma26 /blobServices/default)`
+- Diagnostic categories enabled: `allogs (StorageRead, storagewrite, etc.) and Transaction metrics via diag-blob-logs`
+- Destination table: `StorageBlobLogs`
+- Query executed: `StorageBlobLogs
+| where TimeGenerated > ago(1h)
+| project TimeGenerated, OperationName, StatusCode, Uri
+| order by TimeGenerated desc
+| take 20`
+- Result: Returned `ListBlobs` (HTTP 200) and `PutBlob` (HTTP 201) records for `https://stobservabilityifeoma26.blob.core.windows.net/lab-logs-test/test-blob.txt` in `law-observability-ifeoma-lab`.
 
 ## Completion checklist
 
-- [ ] I verified my Azure CLI account and subscription.
-- [ ] I identified or created a workspace.
-- [ ] I inspected the resource's supported diagnostic categories.
-- [ ] I configured and verified a diagnostic setting.
-- [ ] I identified the destination table.
-- [ ] I ran a KQL query and recorded the actual result.
+- [x] I verified my Azure CLI account and subscription.
+- [x] I identified or created a workspace.
+- [x] I inspected the resource's supported diagnostic categories.
+- [x] I configured and verified a diagnostic setting.
+- [x] I identified the destination table.
+- [x] I ran a KQL query and recorded the actual result.
 
 ## Key takeaway
 
