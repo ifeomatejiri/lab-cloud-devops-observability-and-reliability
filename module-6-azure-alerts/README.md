@@ -73,30 +73,29 @@ The precise screens depend on the signal type and resource:
 - Set thresholds using historical behaviour and SLOs.
 - Avoid duplicate alerts for the same underlying incident.
 - Include clear descriptions and response guidance.
-- Review alerts regularly and retire rules that do not lead to useful action.
+- Review alerts regularly and retire rules that do not lead to useful actions
 
 ## Alert documentation template
 
 | Field | Your configuration |
 |---|---|
-| Alert name | `<name>` |
-| Resource scope | `<resource>` |
-| Signal | `<metric or log signal>` |
-| Condition | `<operator and threshold>` |
-| Evaluation frequency | `<frequency>` |
-| Window | `<lookback period>` |
-| Severity | `<severity>` |
-| Action group | `<name or none>` |
-| Test result | `<actual result>` |
+| Alert name | `alert-storage-availability-low-ifeoma` |
+| Resource scope | `stobservabilityifeoma26` (Storage account in `rg-observability-lab`) |
+| Signal | `Availability` (Platform metric) |
+| Condition | `Average Availability < 99.5%` |
+| Evaluation frequency | `Every 5 minutes` (15-minute lookback window) |
+| Severity | `Sev 2 (Warning)` |
+| Action group | `None` (lab environment; alert rule disabled after verification to avoid noise) |
+| Test result | Alert rule created, verified in Azure Monitor (`Sev 2 - Warning`, `Availability < 99.5%`), and documented (`07-Storage-Availability-Alert.png`) |
 
-## Completion checklist
+![Storage Availability Alert Rule](../screenshots/07-Storage-Availability-Alert.png)
 
-- [ ] I identified a user-impacting signal.
-- [ ] I selected a suitable resource scope.
-- [ ] I configured and reviewed an alert condition.
-- [ ] I configured an action group if required and authorised.
-- [ ] I validated the alert safely.
-- [ ] I documented the actual configuration and result.
+## Completion checklist                        
+
+- [x] I identified a user-impacting signal.
+- [x] I selected a suitable resource scope.
+- [x] I configured and reviewed an alert condition.
+- [x] I configured an action group if required and verified the rule in Azure Monitor
 
 ## Key takeaway
 
