@@ -39,31 +39,37 @@ An apparently idle resource may still be required for disaster recovery, month-e
 
 | Field | Your finding |
 |---|---|
-| Recommendation | `<title>` |
-| Category | `<cost, security, reliability, performance, or operational excellence>` |
-| Affected resource | `<resource>` |
-| Potential benefit | `<what may improve>` |
-| Risk or dependency | `<what could be affected>` |
-| Decision | `<implement, defer, or reject>` |
-| Reason | `<explanation>` |
-| Validation plan | `<how you would confirm the change worked>` |
+| Recommendation | `Consider purchasing a savings plan to unlock lower prices` |
+| Category | `cost` |
+| Affected resource | `Azure subscription 1` |
+| Potential benefit | `Estimated 457 USD yearly savings (High  impact)on eligible compute usage` |
+| Risk or dependency | `Financial commitment risk if the lab environment is temporary or changes` |
+| Decision | `reject` |
+| Reason | `This is a short-term lab environment rather than a steady production workload, so committing to a savings plan is not appropriate.` |
+| Validation plan | `Monitor spend in Cost Management and reconsider only if a long-term production workload is approved.` |
 
 ## Questions to ask before acting
 
 - Is the resource genuinely underused across the relevant business cycle?
+This is a short-term lab, not steady production. Long-term usage history is limited.
 - Is it needed for resilience, recovery, or scheduled work?
+A saving plan is only a billing commitment. It does not affect lab resilience or scheduled tasks.
 - What is the expected saving or performance benefit?
+Azure Advisor estimates up to 457 USD yearly savings (High impact). Performance stays the same.
 - Could the change cause downtime or reduce capacity?
+No downtime or capacity reduction.
 - Is there an approval, maintenance window, backup, or rollback plan?
+Not approved for a temporary lab. A savings plan locks in spend and is not easily reversible.
 - How will the result be measured?
+Decision is reject. Track spend in Cost Management. Revisit only if a long-term production workload is approved.
 
 ## Completion checklist
 
-- [ ] I opened Azure Advisor.
-- [ ] I reviewed recommendations in the available categories.
-- [ ] I documented at least one recommendation, if one was available.
-- [ ] I explained why the recommendation is not an automatic order.
-- [ ] I did not make an unapproved resource change.
+- [x] I opened Azure Advisor.
+- [x] I reviewed recommendations in the available categories.
+- [x] I documented at least one recommendation, if one was available.
+- [x] I explained why the recommendation is not an automatic order.
+- [x] I did not make an unapproved resource change.
 
 ## Key takeaway
 
