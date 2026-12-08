@@ -78,13 +78,30 @@ For each observation, identify the golden signal:
 - Payment service or connection pool near capacity: saturation.
 
 Then explain which logs and traces you would inspect to find the cause.
+### Investigation: Logs and Traces
+
+To find the cause of the checkout and payment issues, I would inspect the following logs and traces:
+
+**Logs to inspect:**
+- Checkout application logs to identify errors during checkout.
+- Payment service logs to investigate failed payment requests.
+- Database logs to identify slow database queries.
+- Error logs to check for exceptions and application failures.
+
+**Traces to inspect:**
+- Checkout request traces to identify where the request is slowing down.
+- Payment service traces to investigate delays in payment processing.
+- Database traces to identify slow database operations.
+- External dependency traces to determine whether the payment provider is causing delays.
+
+By comparing logs, traces, and metrics, I can identify the source of the problem and determine the appropriate solution.
 
 ## Completion checklist
 
-- [ ] I can define logs, metrics, and traces.
-- [ ] I can explain latency, traffic, errors, and saturation.
-- [ ] I can describe why user impact should guide an incident investigation.
-- [ ] I completed the scenario exercise.
+- [x] I can define logs, metrics, and traces.
+- [x] I can explain latency, traffic, errors, and saturation.
+- [x] I can describe why user impact should guide an incident investigation.
+- [x] I completed the scenario exercise.
 
 ## Key takeaway
 
