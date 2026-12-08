@@ -90,13 +90,37 @@ Error budget = total eligible time or events × (1 - SLO target)
 
 For time-based calculations, convert the time window to minutes first. For request-based calculations, use the eligible request count.
 
+1. 99.5% availability SLO over 30 days.
+Allowed unavailability:
+100%-99.5%=0.5%(0.005)
+Total time in 30 days:
+30 x 24 x 60 =43,200 minutes
+Error budget:
+43,200 x 0.005 = 216 minutes (or 3 hours 36 minutes)
+
+2. 99.95% availability SLO over 7 days:
+Allowed unavailability:
+100% - 99.95% = 0.05% (0.0005)
+Total time in 7 days:
+7 x 24 x 60 = 10,080 minutes
+Error budget:
+10,080 x 0.0005 = 5.04 minutes (or 5 minutes 2.4 seconds)
+
+3. 99.9% successful-request SLO with 250,000 eligible requests.
+Allowed failure percentage:
+100% -99.9% = 0.1% (0.001)
+Error budget: 
+250,000 x 0.001 = 250 failed requests
+
+
+
 ## Completion checklist
 
-- [ ] I can define an SLI.
-- [ ] I can define an SLO.
-- [ ] I can calculate an error budget.
-- [ ] I can explain the difference between time-based and request-based SLIs.
-- [ ] I can explain how teams use error budgets to guide reliability decisions.
+- [x] I can define an SLI.
+- [x] I can define an SLO.
+- [x] I can calculate an error budget.
+- [x] I can explain the difference between time-based and request-based SLIs.
+- [x] I can explain how teams use error budgets to guide reliability decisions.
 
 ## Key takeaway
 
